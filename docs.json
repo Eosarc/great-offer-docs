@@ -61,6 +61,7 @@
           {
             "group": "Interview practice",
             "pages": [
+              "en/practice/mock-interview",
               "en/practice/rehearse"
             ]
           },
@@ -68,6 +69,7 @@
             "group": "Review interviews",
             "pages": [
               "en/review/records",
+              "en/review/export",
               "en/review/summary",
               "en/review/qa-and-transcript",
               "en/review/improvement"
@@ -171,6 +173,7 @@
           {
             "group": "Práctica de entrevistas",
             "pages": [
+              "es/practice/mock-interview",
               "es/practice/rehearse"
             ]
           },
@@ -178,6 +181,7 @@
             "group": "Revisar entrevistas",
             "pages": [
               "es/review/records",
+              "es/review/export",
               "es/review/summary",
               "es/review/qa-and-transcript",
               "es/review/improvement"
@@ -281,6 +285,7 @@
           {
             "group": "Entraînement",
             "pages": [
+              "fr/practice/mock-interview",
               "fr/practice/rehearse"
             ]
           },
@@ -288,6 +293,7 @@
             "group": "Analyser les entretiens",
             "pages": [
               "fr/review/records",
+              "fr/review/export",
               "fr/review/summary",
               "fr/review/qa-and-transcript",
               "fr/review/improvement"
@@ -391,6 +397,7 @@
           {
             "group": "面接練習",
             "pages": [
+              "ja/practice/mock-interview",
               "ja/practice/rehearse"
             ]
           },
@@ -398,6 +405,7 @@
             "group": "面接の振り返り",
             "pages": [
               "ja/review/records",
+              "ja/review/export",
               "ja/review/summary",
               "ja/review/qa-and-transcript",
               "ja/review/improvement"
@@ -501,6 +509,7 @@
           {
             "group": "면접 연습",
             "pages": [
+              "ko/practice/mock-interview",
               "ko/practice/rehearse"
             ]
           },
@@ -508,6 +517,7 @@
             "group": "면접 복기",
             "pages": [
               "ko/review/records",
+              "ko/review/export",
               "ko/review/summary",
               "ko/review/qa-and-transcript",
               "ko/review/improvement"
@@ -611,6 +621,7 @@
           {
             "group": "面试练习",
             "pages": [
+              "zh/practice/mock-interview",
               "zh/practice/rehearse"
             ]
           },
@@ -618,6 +629,7 @@
             "group": "面试复盘",
             "pages": [
               "zh/review/records",
+              "zh/review/export",
               "zh/review/summary",
               "zh/review/qa-and-transcript",
               "zh/review/improvement"
